@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "abracadabrax-fantasy-map-generator",
+  "displayName": "Abracadabrax Fantasy Map Generator",
+  "version": "1.0.0",
+  "description": "Fantasy map generator: describe an imaginary world, continent, kingdom, island, city or dungeon and Claude prepares a map for your tabletop campaign, novel or game, with the place names you choose labeled on it, on aged parchment, in black ink or in full color, rendered with your Abracadabrax credits.",
+  "author": {
+    "name": "Abracadabrax",
+    "url": "https://abracadabrax.app"
+  },
+  "homepage": "https://abracadabrax.app/mcp#fantasy-map-generator",
+  "repository": "https://github.com/abracadabrax-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "fantasy-map",
+    "map-generator",
+    "dnd-map",
+    "world-map",
+    "worldbuilding",
+    "dungeon-map",
+    "rpg-map",
+    "tabletop",
+    "ai-image",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://abracadabrax.app/privacy",
+  "termsOfServiceUrl": "https://abracadabrax.app/terms",
+  "supportUrl": "https://abracadabrax.app/support",
+  "documentationUrl": "https://abracadabrax.app/mcp#fantasy-map-generator"
+}

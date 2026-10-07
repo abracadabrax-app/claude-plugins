@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "abracadabrax-ai-wallpaper-maker",
+  "displayName": "Abracadabrax AI Wallpaper Maker",
+  "version": "1.0.0",
+  "description": "AI wallpaper maker: describe a theme and a style and Claude prepares a wallpaper sized for your phone (9:16), desktop (16:9), tablet (4:3) or a square screen, composed with space kept clear for the clock and the icons, rendered with your Abracadabrax credits.",
+  "author": {
+    "name": "Abracadabrax",
+    "url": "https://abracadabrax.app"
+  },
+  "homepage": "https://abracadabrax.app/mcp#ai-wallpaper-maker",
+  "repository": "https://github.com/abracadabrax-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "wallpaper",
+    "wallpaper-maker",
+    "phone-wallpaper",
+    "desktop-wallpaper",
+    "lock-screen",
+    "iphone-wallpaper",
+    "aesthetic-wallpaper",
+    "background",
+    "ai-image",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://abracadabrax.app/privacy",
+  "termsOfServiceUrl": "https://abracadabrax.app/terms",
+  "supportUrl": "https://abracadabrax.app/support",
+  "documentationUrl": "https://abracadabrax.app/mcp#ai-wallpaper-maker"
+}

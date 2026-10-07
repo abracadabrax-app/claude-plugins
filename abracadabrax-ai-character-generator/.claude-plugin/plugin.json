@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "abracadabrax-ai-character-generator",
+  "displayName": "Abracadabrax AI Character Generator",
+  "version": "1.0.0",
+  "description": "AI character generator: describe a hero, a villain or a mascot and Claude prepares an original character for your fantasy, RPG or tabletop campaign, video game or story, as a portrait, a full-body figure or a character sheet with front, side and back views, rendered with your Abracadabrax credits.",
+  "author": {
+    "name": "Abracadabrax",
+    "url": "https://abracadabrax.app"
+  },
+  "homepage": "https://abracadabrax.app/mcp#ai-character-generator",
+  "repository": "https://github.com/abracadabrax-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "character-generator",
+    "character-design",
+    "rpg-character",
+    "dnd-character",
+    "fantasy-art",
+    "character-sheet",
+    "mascot",
+    "concept-art",
+    "ai-image",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://abracadabrax.app/privacy",
+  "termsOfServiceUrl": "https://abracadabrax.app/terms",
+  "supportUrl": "https://abracadabrax.app/support",
+  "documentationUrl": "https://abracadabrax.app/mcp#ai-character-generator"
+}

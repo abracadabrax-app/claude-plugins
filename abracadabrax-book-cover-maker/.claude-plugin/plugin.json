@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "abracadabrax-book-cover-maker",
+  "displayName": "Abracadabrax Book Cover Maker",
+  "version": "1.0.0",
+  "description": "Book cover maker: give Claude the title, the subtitle, the author name, the genre and the look you want and Claude prepares a front cover for an ebook, a Kindle book or a print book in 2:3 portrait format, with the text set in the design, rendered with your Abracadabrax credits.",
+  "author": {
+    "name": "Abracadabrax",
+    "url": "https://abracadabrax.app"
+  },
+  "homepage": "https://abracadabrax.app/mcp#book-cover-maker",
+  "repository": "https://github.com/abracadabrax-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "book-cover",
+    "book-cover-maker",
+    "ebook-cover",
+    "kindle-cover",
+    "self-publishing",
+    "kdp",
+    "cover-design",
+    "novel-cover",
+    "ai-image",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://abracadabrax.app/privacy",
+  "termsOfServiceUrl": "https://abracadabrax.app/terms",
+  "supportUrl": "https://abracadabrax.app/support",
+  "documentationUrl": "https://abracadabrax.app/mcp#book-cover-maker"
+}
