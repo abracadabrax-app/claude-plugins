@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "abracadabrax-book-cover-maker": {
-      "type": "http",
-      "url": "https://abracadabrax.app/api/claude/book-cover-maker/mcp"
-    }
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "abracadabrax-ai-wallpaper-maker": {
-      "type": "http",
-      "url": "https://abracadabrax.app/api/claude/ai-wallpaper-maker/mcp"
-    }
-  }
-}

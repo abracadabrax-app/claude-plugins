@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "abracadabrax-app-icon-generator": {
-      "type": "http",
-      "url": "https://abracadabrax.app/api/claude/app-icon-generator/mcp"
-    }
-  }
-}

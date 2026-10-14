@@ -17,16 +17,6 @@ Plugins that let Claude create media with Abracadabrax. Each one talks to a host
 | [Abracadabrax Coloring Page Maker](abracadabrax-coloring-page-maker) | Printable black-and-white coloring pages for toddlers, kids and adults | `/plugin install abracadabrax-coloring-page-maker@abracadabrax` |
 | [Abracadabrax Greeting Card & Invitation Maker](abracadabrax-greeting-card-maker) | Personal greeting cards and invitations with your message printed on them | `/plugin install abracadabrax-greeting-card-maker@abracadabrax` |
 | [Abracadabrax Podcast Intro & Jingle Maker](abracadabrax-podcast-jingle-maker) | Short podcast and channel intros: instrumental or a sung tagline with the show's name | `/plugin install abracadabrax-podcast-jingle-maker@abracadabrax` |
-| [Abracadabrax AI Character Generator](abracadabrax-ai-character-generator) | Original characters: portraits, full-body figures and character sheets | `/plugin install abracadabrax-ai-character-generator@abracadabrax` |
-| [Abracadabrax Sticker & Emoji Maker](abracadabrax-sticker-emoji-maker) | Die-cut stickers and emoji-style icons, one design or a set | `/plugin install abracadabrax-sticker-emoji-maker@abracadabrax` |
-| [Abracadabrax Tattoo Design Generator](abracadabrax-tattoo-design-generator) | Original tattoo designs: stencil-ready drawings and flash sheets | `/plugin install abracadabrax-tattoo-design-generator@abracadabrax` |
-| [Abracadabrax Fantasy Map Generator](abracadabrax-fantasy-map-generator) | Maps of imaginary worlds, kingdoms, cities and dungeons | `/plugin install abracadabrax-fantasy-map-generator@abracadabrax` |
-| [Abracadabrax AI Wallpaper Maker](abracadabrax-ai-wallpaper-maker) | Wallpapers sized for phone, desktop and tablet | `/plugin install abracadabrax-ai-wallpaper-maker@abracadabrax` |
-| [Abracadabrax Pixel Art & Game Sprite Generator](abracadabrax-pixel-art-generator) | 8-bit and 16-bit pixel art: sprites, sprite sheets, items, tiles, scenes | `/plugin install abracadabrax-pixel-art-generator@abracadabrax` |
-| [Abracadabrax T-Shirt Design Maker](abracadabrax-tshirt-design-maker) | Original t-shirt and hoodie graphics with your slogan | `/plugin install abracadabrax-tshirt-design-maker@abracadabrax` |
-| [Abracadabrax Comic Strip Maker](abracadabrax-comic-strip-maker) | Original comic strips of 3 to 6 panels with speech bubbles | `/plugin install abracadabrax-comic-strip-maker@abracadabrax` |
-| [Abracadabrax Book Cover Maker](abracadabrax-book-cover-maker) | Front covers for ebooks, Kindle and print books, with title and author | `/plugin install abracadabrax-book-cover-maker@abracadabrax` |
-| [Abracadabrax App Icon Generator](abracadabrax-app-icon-generator) | App icons for iOS, Android, web and desktop apps | `/plugin install abracadabrax-app-icon-generator@abracadabrax` |
 
 Add this marketplace in Claude Code first:
 

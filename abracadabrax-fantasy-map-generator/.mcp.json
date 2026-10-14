@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "abracadabrax-fantasy-map-generator": {
-      "type": "http",
-      "url": "https://abracadabrax.app/api/claude/fantasy-map-generator/mcp"
-    }
-  }
-}

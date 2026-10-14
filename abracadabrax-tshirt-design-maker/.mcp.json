@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "abracadabrax-tshirt-design-maker": {
-      "type": "http",
-      "url": "https://abracadabrax.app/api/claude/tshirt-design-maker/mcp"
-    }
-  }
-}
